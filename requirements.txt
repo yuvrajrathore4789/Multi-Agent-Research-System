@@ -1,0 +1,126 @@
+# ==========================
+# Core LangChain Ecosystem
+# ==========================
+
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# ==========================
+# LangGraph (Multi-Agent)
+# ==========================
+
+langgraph
+
+# ==========================
+# Mistral AI
+# ==========================
+
+langchain-mistralai
+mistralai
+
+# ==========================
+# Search Tool
+# ==========================
+
+tavily-python
+
+# ==========================
+# Web Scraping
+# ==========================
+
+beautifulsoup4
+requests
+lxml
+
+# ==========================
+# Environment Variables
+# ==========================
+
+python-dotenv
+
+# ==========================
+# FastAPI Backend
+# ==========================
+
+fastapi
+uvicorn[standard]
+
+# ==========================
+# Data Validation
+# ==========================
+
+pydantic
+
+# ==========================
+# Async Support
+# ==========================
+
+aiohttp
+httpx
+
+# ==========================
+# Token Counting
+# ==========================
+
+tiktoken
+
+# ==========================
+# Logging & Utilities
+# ==========================
+
+rich
+colorama
+
+# ==========================
+# LangSmith (Optional)
+# ==========================
+
+langsmith
+
+# ==========================
+# Document Loaders
+# ==========================
+
+pypdf
+unstructured
+
+# ==========================
+# Vector Database (Optional)
+# ==========================
+
+chromadb
+
+# ==========================
+# Embeddings (Optional)
+# ==========================
+
+sentence-transformers
+transformers
+torch
+
+# ==========================
+# Retry Handling
+# ==========================
+
+tenacity
+
+# ==========================
+# Serialization
+# ==========================
+
+orjson
+
+# ==========================
+# Testing
+# ==========================
+
+pytest
+
+# ==========================
+# Notebook Support (Optional)
+# ==========================
+
+jupyter
+ipykernel
